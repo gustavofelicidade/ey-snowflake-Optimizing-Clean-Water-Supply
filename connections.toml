@@ -1,0 +1,8 @@
+[myconnection]
+account = "YRBYMKV-TEB64535"
+user = "GUSTAVOFELICIDADE"
+authenticator = "externalbrowser"
+role = "ACCOUNTADMIN"
+warehouse = "COMPUTE_WH"
+database = "SNOWFLAKE"
+schema = "ACCOUNT_USAGE"
